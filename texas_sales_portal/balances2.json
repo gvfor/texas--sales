@@ -1,0 +1,44 @@
+{
+    "flights": {
+        "advance": 125,
+        "balance": 0,
+        "status": "success",
+        "receipts_success": 5
+    },
+    "visas": {
+        "advance": 120,
+        "balance": 0,
+        "status": "success",
+        "receipts_success": 0
+    },
+    "holidays": {
+        "advance": 500,
+        "balance": 0,
+        "status": "success",
+        "receipts_success": 500
+    },
+    "vfs": {
+        "advance": 500,
+        "balance": 0,
+        "status": "collected",
+        "receipts_success": 455
+    },
+    "hotels": {
+        "advance": 150,
+        "balance": 0,
+        "status": "success",
+        "receipts_success": 0
+    },
+    "transportations": {
+        "advance": 120,
+        "balance": 30,
+        "status": "success",
+        "receipts_success": 0
+    },
+    "others": {
+        "advance": 120,
+        "balance": 30,
+        "status": "pending",
+        "receipts_success": 0
+    }
+}

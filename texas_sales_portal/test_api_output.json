@@ -1,0 +1,39 @@
+{
+    "countries": [
+        {
+            "id": 1,
+            "country": "Bahrain",
+            "image": "visaCountry\/xRiYes74WzbhObxxvsxBIuHcYO2jExBZFxB8IErH.png",
+            "status": "Active"
+        },
+        {
+            "id": 3,
+            "country": "Qatar",
+            "image": "visaCountry\/X76VRrrZOPJr5ciegR7d6V7C2k8dCHRXPEA9wsQq.png",
+            "status": "Active"
+        },
+        {
+            "id": 4,
+            "country": "Saudi Arabia",
+            "image": "visaCountry\/8TqAA773xGxyFuySLkNHZnCUGT9f5m9LGojkrxy7.png",
+            "status": "Active"
+        },
+        {
+            "id": 2,
+            "country": "UAE",
+            "image": "visaCountry\/RWQlubuvCQhthBFZUNbeJOlOQgIpBcxzsFblg98V.png",
+            "status": "Active"
+        }
+    ],
+    "packs": [
+        {
+            "id": 4,
+            "title": "1 MONTH A1 VISA",
+            "price": "15.000",
+            "visa_types_id": 5,
+            "visa_countries_id": 3,
+            "status": "Active",
+            "description": "30 Days single entry for visitors. Enjoyable 30 days visa with us."
+        }
+    ]
+}

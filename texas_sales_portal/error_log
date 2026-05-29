@@ -1,0 +1,45 @@
+[06-Jan-2026 12:06:04 UTC] PHP Warning:  require(/home/texastravels/sales.texasconnect.site/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:06:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/texastravels/sales.texasconnect.site/../vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/texastravels/sales.texasconnect.site/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:06:06 UTC] PHP Warning:  require(/home/texastravels/sales.texasconnect.site/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:06:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/texastravels/sales.texasconnect.site/../vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/texastravels/sales.texasconnect.site/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:18 UTC] PHP Warning:  require(/home/texastravels/sales.texasconnect.site/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/texastravels/sales.texasconnect.site/../vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/texastravels/sales.texasconnect.site/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:24 UTC] PHP Warning:  require(/home/texastravels/sales.texasconnect.site/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/texastravels/sales.texasconnect.site/../vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/texastravels/sales.texasconnect.site/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:27 UTC] PHP Warning:  require(/home/texastravels/sales.texasconnect.site/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/texastravels/sales.texasconnect.site/../vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/texastravels/sales.texasconnect.site/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:30 UTC] PHP Warning:  require(/home/texastravels/sales.texasconnect.site/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/texastravels/sales.texasconnect.site/../vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/texastravels/sales.texasconnect.site/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:54 UTC] PHP Warning:  require(/home/texastravels/sales.texasconnect.site/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:07:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/texastravels/sales.texasconnect.site/../vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/texastravels/sales.texasconnect.site/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:08:42 UTC] PHP Warning:  require(/home/texastravels/sales.texasconnect.site/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:08:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/texastravels/sales.texasconnect.site/../vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/texastravels/sales.texasconnect.site/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:08:46 UTC] PHP Warning:  require(/home/texastravels/sales.texasconnect.site/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/texastravels/sales.texasconnect.site/index.php on line 22
+[06-Jan-2026 12:08:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/texastravels/sales.texasconnect.site/../vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/texastravels/sales.texasconnect.site/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/texastravels/sales.texasconnect.site/index.php on line 22

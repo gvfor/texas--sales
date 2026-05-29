@@ -1,0 +1,16 @@
+﻿--- Head #12 Summary ---
+Name: Balance Man
+Current Balance Amount Column: 20.000
+Current Balance (Legacy 'balance' column): 60.000
+Current Wallet: 0.000
+
+--- Ledger Entries ---
+[2026-03-28 16:30:42] Flight #40: D=60.000, C=0.000 | Flight Booking: TXNFL40
+[2026-03-28 16:30:42] Flight #40: D=0.000, C=40.000 | Advance Paid for Flight: TXNFL40
+Ledger Calculated Balance (Debit - Credit): 20
+
+--- Original Data Audit ---
+Receipts found: 0
+
+Bookings in flight_bookings:
+ID: 40 | Payable: 60.000 | Paid: 40.000 | Bal: 20.000 | Date: 2026-03-28 15:01:19

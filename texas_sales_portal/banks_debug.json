@@ -1,0 +1,48 @@
+{
+    "banks": [
+        {
+            "id": 1,
+            "bank_name": "National Bank of Bahrain",
+            "account_number": "500600700800"
+        },
+        {
+            "id": 2,
+            "bank_name": "DenizBank A.\u015e., Bahrain",
+            "account_number": "56487564654"
+        }
+    ],
+    "accounts": [
+        {
+            "id": 1,
+            "bank_id": null,
+            "name": "Cash Account",
+            "type": "cash",
+            "current_balance": "5000.00",
+            "bank": null
+        },
+        {
+            "id": 2,
+            "bank_id": null,
+            "name": "STC ACCOUNT",
+            "type": "cash",
+            "current_balance": "249820.00",
+            "bank": null
+        },
+        {
+            "id": 3,
+            "bank_id": null,
+            "name": "Company Cash",
+            "type": "cash",
+            "current_balance": "100.00",
+            "bank": null
+        },
+        {
+            "id": 4,
+            "bank_id": null,
+            "name": "Company Cash",
+            "type": "cash",
+            "current_balance": "90.00",
+            "bank": null
+        }
+    ]
+}

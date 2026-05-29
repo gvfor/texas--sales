@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "XSRF-TOKEN",
+      "value": "eyJpdiI6IlVTV09VL0lPWFVSSGNxaEd1RmVtb3c9PSIsInZhbHVlIjoiOVhYTGRhYW1BUjIvQy85WldidlVLQkdvQ1dqeS80Q1hIWkVZM2M4Um54OGpFdFpScmhvUE9kd0NNVC9pVWdmazhCVnB6RDRtRGxXdk5GbEdKeDZ1eWViek9JNjlWYkhJWlNNbFRDWnY1NWFselk1L3oxUmVSZzRWSHBramVUYTkiLCJtYWMiOiJlM2M1NmY1OGNmNWU4NjQxMGIzOGFjNDFlNTlhOWNmMjg0OTRmZTE1YjQxMjdmNGQ4ZDlhNWRhMzdlMTRjNzAxIiwidGFnIjoiIn0%3D",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1774362078.818152,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "accounts_portal_texas_travels_session",
+      "value": "eyJpdiI6IlJBVG1BK2NhRDU2bDZkektBenFTd1E9PSIsInZhbHVlIjoiSkZST01lVWlqTms1Yy9hbHRJWlVSN2hDbEhUV3BLVGxnbXdaR0VOaXlxVnBhY01OZ0xLWnR2bEhwa040L21pSG16bzE2N1B0YW44UC9BTWE1bTl2TlpLU3pjVW5uK0Z4M2Y5MHdkY1NyVUpWaXI3d0J2YVFUZXhCV3VZOUdyUUQiLCJtYWMiOiJlNDQ0YzU4MDgxYWMxYjgzMzFmZjgyMzgyMWY5Yzc4YTVhMDQyOWJhMmRlMTQzYTNhMDlhZjA1MWU5NmNjZGRmIiwidGFnIjoiIn0%3D",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1774362078.818285,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

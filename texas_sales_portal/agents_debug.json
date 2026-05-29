@@ -1,0 +1,19 @@
+[
+    {
+        "id": 1,
+        "first_name": "Afsal",
+        "last_name": "Kt",
+        "full_name": "Afsal Kt",
+        "salesman_id": 3,
+        "phone_no": "07034183646",
+        "email_id": "afsal@gmail.com",
+        "nationality": "Albania",
+        "address": "Kuttippurathodi house Malayil\r\nKadampuzha, Valancherry",
+        "balance": "150.000",
+        "salesman": {
+            "id": 3,
+            "name": "Sinan Sales"
+        },
+        "name": "Afsal Kt"
+    }
+]

@@ -1,0 +1,12 @@
+﻿Table: flight_bookings
+Columns: id, head_id, client_type, agent, user_id, care_of, from_location, to_location, payment_method, payment_proof, bank_id, bank_name, payment_status, payment_reference, payable_amount, balance_amount, created_at, updated_at, advance_paid_amount
+
+Table: hotel_bookings
+Columns: id, head_id, is_inhouse, expected_supplier_cost, supplier_id, supplier_name, client_type, agent, user_id, prefix, guest_name, care_of, country, days, check_in_date, payable_amount, payment_method, payment_proof, bank_id, bank_name, payment_status, payment_reference, order_status, created_at, updated_at, profit, advance_paid_amount, balance_amount
+
+Table: transportations
+Columns: id, head_id, is_inhouse, expected_supplier_cost, supplier_id, supplier_name, client_type, agent, created_by, prefix, name, care_of, pickup, drop, drop_date, drop_time, payable_amount, payment_method, payment_proof, bank_id, bank_name, vehicle, payment_status, payment_reference, is_edited, created_at, updated_at, deleted_at, profit, advance_paid_amount, balance_amount
+
+Table: other_services
+Columns: id, head_id, is_inhouse, expected_supplier_cost, supplier_id, supplier_name, client_type, agent, created_by, prefix, name, care_of, service_name, narration, payable_amount, payment_method, payment_proof, bank_id, bank_name, payment_status, payment_reference, created_at, updated_at, deleted_at, profit, advance_paid_amount, balance_amount
+

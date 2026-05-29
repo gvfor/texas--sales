@@ -1,0 +1,8 @@
+﻿Warning: TTY mode is not supported on Windows platform.
+PHPUnit 9.6.22 by Sebastian Bergmann and contributors.
+
+...                                                                 3 / 3 (100%)
+
+Time: 00:21.112, Memory: 36.00 MB
+
+OK (3 tests, 4 assertions)
